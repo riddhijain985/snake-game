@@ -1,0 +1,82 @@
+body{
+    background-color:black;
+}
+.Game-board{
+    display: grid;
+    grid-template-columns: repeat(5,50px) ;
+    grid-template-rows: repeat(6,50px);
+    gap: 4px;
+    justify-content: center;
+    margin-top: 70px;
+
+}
+
+.container{
+    background-color: bisque;
+    align-content: center;
+    text-align: center;
+    height: 50px;
+    width:50px;
+}
+
+h1{
+    text-align: center;
+    color: #F70063;
+    background-color: #167D8D;
+    margin: 0px;
+    padding-top: 0px;
+    display: cover;
+}
+.dir-button{
+    height: 40px;
+    width: 40px;
+    background-color: #31AAA9;
+    border: none;
+    gap: 4px;
+    cursor: pointer;
+}
+.button-class{
+    width:128px;
+    height: 88px;
+    display:flex;
+    flex-wrap: wrap;
+    justify-self: center;
+    text-align: center;
+    gap: 4px;
+    margin-top: 10px;
+
+}
+
+#up{
+    margin-left: 44px;
+    margin-right: 40px;
+}
+
+#down{
+    background-color: #ED96D7;
+}
+
+.game-over{
+    justify-self: center;
+    color: #1CB3C8;
+    display: none;
+}
+
+#newGame{
+    justify-self: center;
+    width: 100px;
+    height: 30px;
+    display: block;
+    background-color: #FE8A71;
+    margin-bottom: none;
+    border: none;
+    border-radius: 4px;
+    display: none;
+}
+
+#score-board{
+    color: #ED96D7;
+    justify-self: center;
+    font-size: 30px;
+    margin-top: 10px;
+}
